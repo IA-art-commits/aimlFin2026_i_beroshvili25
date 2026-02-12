@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="188aa1c1-367b-481f-9d65-7fd09175710b" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/AIML_Final_Project_Submission.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task_1/cnn_1d_convolution.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task_1/cnn_architecture.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task_1/cnn_confusion_matrix.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task_1/cnn_training_accuracy.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task_1/cnn_training_loss.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task_1/conv_net.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task_1/toy_traffic_sequences.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task_2/attention_heatmap.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task_2/attention_heatmap_trained.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task_2/positional_encoding_curves.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task_2/positional_encoding_matrix.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task_2/transformer.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task_2/transformer_training_accuracy.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task_2/transformer_training_loss.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task_3/ddos.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task_3/ddos_regression.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task_3/detected_intervals.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task_3/i_beroshvili25_91478_server.log.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task_3/regression_fit.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task_3/requests_per_minute.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/task_3/residuals_z.png" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 2
+}]]></component>
+  <component name="ProjectId" id="39ZtbbGDp32MPP5clTBfwQ406FY" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-4762d8aabb82-6d6dccd035ac-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.30387.173" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="188aa1c1-367b-481f-9d65-7fd09175710b" name="Changes" comment="" />
+      <created>1770915495600</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1770915495600</updated>
+    </task>
+    <servers />
+  </component>
+</project>
